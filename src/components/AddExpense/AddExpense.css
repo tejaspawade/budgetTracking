@@ -1,0 +1,68 @@
+.add-expense-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+  background: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Arial', sans-serif;
+}
+
+.add-expense-container h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.add-expense-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.add-expense-form select,
+.add-expense-form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.add-expense-form select:focus,
+.add-expense-form input:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+.add-expense-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #28a745;
+  color: white;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.add-expense-btn:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+.error {
+  color: #e74c3c;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.success {
+  color: #28a745;
+  font-size: 16px;
+  margin-bottom: 10px;
+}

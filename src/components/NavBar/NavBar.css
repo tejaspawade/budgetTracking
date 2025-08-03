@@ -1,0 +1,54 @@
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #cda317; /* Blue background */
+  color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Navbar title */
+.navbar-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Navbar buttons container */
+.navbar-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+/* Navbar buttons */
+.navbar-btn {
+  padding: 8px 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #ffffff; /* White button background */
+  color: #3498db; /* Blue text */
+  font-weight: bold;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar-btn:hover {
+  background-color: #2980b9; /* Darker blue background */
+  color: white; /* White text on hover */
+}
+
+/* Logout button */
+.navbar-btn.logout {
+  background-color: #e74c3c; /* Red background */
+  color: white;
+}
+
+.navbar-btn.logout:hover {
+  background-color: #c0392b; /* Darker red background */
+}
